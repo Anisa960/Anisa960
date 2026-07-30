@@ -1,54 +1,68 @@
-\# Hi 👋 I'm Anisa Ramzan
+\# Hi there 👋, I'm Anisa Ramzan
 
 
 
-\## BS Software Engineering Student
+\## 💻 BS Software Engineering Student
 
 
 
-I am passionate about Artificial Intelligence, Machine Learning, Data Science, NLP, and Python Development.
+I am passionate about Artificial Intelligence, Machine Learning, Data Science, and Natural Language Processing. I enjoy building AI-powered solutions and continuously improving my software engineering skills.
 
 
 
-\## Skills
+\---
 
 
 
-\- Python
-
-\- Machine Learning
-
-\- Data Science
-
-\- Scikit-learn
-
-\- Pandas
-
-\- NumPy
-
-\- Streamlit
-
-\- Git \& GitHub
+\## 🚀 Tech Stack
 
 
 
-\## Projects
+\- 🐍 Python
+
+\- 🤖 Machine Learning
+
+\- 📊 Data Science
+
+\- 🧠 Scikit-learn
+
+\- 📈 Pandas
+
+\- 🔢 NumPy
+
+\- 🌐 Streamlit
+
+\- 💻 HTML, CSS, JavaScript
+
+\- 🔧 Git \& GitHub
 
 
 
-\- Titanic Survival Prediction
-
-\- Spam Detection using NLP
-
-\- Intelligent Diabetes Prediction
-
-\- Heart Disease Prediction
-
-\- AI Pathfinding Game
+\---
 
 
 
-\## Currently Learning
+\## 📂 Featured Projects
+
+
+
+\- 🚢 Titanic Survival Prediction
+
+\- 📧 Spam Detection using NLP
+
+\- ❤️ Heart Disease Prediction
+
+\- 🩺 Intelligent Diabetes Prediction
+
+\- 🤖 Student Complaint Chatbot
+
+
+
+\---
+
+
+
+\## 🌱 Currently Learning
 
 
 
@@ -56,15 +70,25 @@ I am passionate about Artificial Intelligence, Machine Learning, Data Science, N
 
 \- Large Language Models (LLMs)
 
+\- Generative AI
+
 \- Natural Language Processing
 
 
 
-\## Connect with Me
+\---
 
 
 
-\- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN
+\## 📫 Connect With Me
+
+
 
 \- GitHub: https://github.com/Anisa960
+
+\- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN/
+
+
+
+⭐ Thanks for visiting my profile!
 
